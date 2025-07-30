@@ -1,0 +1,74 @@
+BMW Bayileri Harita Uygulaması - Proje Özeti ve Adım Adım Yapılanlar
+===============================================================
+
+1. Proje Kurulumu ve Başlangıç
+-----------------------------
+- Yeni bir Flutter projesi oluşturuldu.
+- Gerekli paketler `pubspec.yaml` dosyasına eklendi:
+  - google_maps_flutter
+  - go_router
+  - google_fonts
+- Android ve iOS için gerekli izinler ve API anahtarları eklendi.
+
+2. Google Maps Entegrasyonu
+---------------------------
+- `google_maps_flutter` ile harita widget'ı eklendi.
+- Başlangıçta kullanıcı konumu gösterimi için `geolocator` eklendi, daha sonra kaldırıldı.
+- Harita ilk olarak İstanbul'a odaklandı.
+
+3. BMW Bayileri Mock JSON ile Listeleme
+---------------------------------------
+- `assets/data/bmw_dealers.json` dosyası oluşturuldu ve 10 adet bayi bilgisi eklendi.
+- `Dealer` adında bir model sınıfı (`lib/models/dealer.dart`) yazıldı.
+- `DealerService` adında bir servis sınıfı (`lib/services/dealer_service.dart`) ile JSON verisi yüklendi.
+
+4. go_router ile Navigasyon
+---------------------------
+- `go_router` ile uygulama rotaları tanımlandı (`lib/router.dart`):
+  - Ana ekran: Bayi haritası ve liste
+  - Detay ekranı: Seçilen bayi detayları
+  - Basit harita ekranı
+
+5. Ana Ekran (BMWDealersScreen)
+-------------------------------
+- Türkiye haritası ve bayi marker'ları gösterildi.
+- Marker'a veya listeden bayiye tıklanınca detay ekranına yönlendirme yapıldı.
+- Bayi listesi için modal bottom sheet kullanıldı.
+- Sol üstte AppBar'da BMW logosu (resim veya text fallback) gösterildi.
+
+6. Detay Ekranı (DealerDetailScreen)
+------------------------------------
+- Seçilen bayi bilgileri, hizmetleri ve iletişim butonları gösterildi.
+- Bayinin konumu küçük bir harita ile gösterildi.
+- Ekranın üst kısmında BMW logosu gösterildi.
+
+7. Tema ve Tasarım
+------------------
+- `lib/theme/bmw_theme.dart` dosyasında BMW kurumsal renkleri ve Google Fonts ile özel tema oluşturuldu.
+- AppBar, butonlar, kartlar ve chip'ler için özel stiller tanımlandı.
+
+8. BMW Logo Widget'ı
+--------------------
+- `lib/widgets/bmw_logo.dart` dosyasında iki widget oluşturuldu:
+  - `BMWLogo`: Text tabanlı veya fallback olarak gösterilen logo
+  - `BMWLogoImage`: Gerçek logo dosyası ile gösterim (assets/images/bmw_logo.png)
+- AppBar ve detay ekranında bu widget kullanıldı.
+
+9. Kullanılan Önemli Widgetlar ve Bileşenler
+--------------------------------------------
+- GoogleMap (google_maps_flutter)
+- Marker (google_maps_flutter)
+- GoRouter (go_router)
+- ModalBottomSheet
+- Card, ListTile, Row, Column, Stack, Positioned
+- FloatingActionButton
+- ElevatedButton, IconButton
+- Chip, Wrap
+- Custom Widgets: BMWLogo, BMWLogoImage
+
+10. Ekstra
+----------
+- Tüm hata ve loading durumları için kullanıcıya bilgi veren widget'lar eklendi.
+- Responsive ve modern bir görünüm için Google Fonts ve tema desteği sağlandı.
+
+Not: Gerçek BMW logosu için `assets/images/bmw_logo.png` dosyası kullanılabilir. Eğer dosya yoksa otomatik olarak "BMW" yazısı gösterilir. 
