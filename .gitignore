@@ -161,3 +161,4 @@ app.*.symbols
 !/packages/flutter_tools/test/data/dart_dependencies_test/**/.packages
 !/dev/ci/**/Gemfile.lock
 >>>>>>> dc63b731171710baf69f7b0a4bffe475ee336aac
+.env
