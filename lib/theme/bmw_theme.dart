@@ -45,14 +45,7 @@ class BMWTheme {
       ),
 
       // Card Teması
-      cardTheme: CardTheme(
-        elevation: 4,
-        shadowColor: bmwBlack.withOpacity(0.1),
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(12),
-        ),
-        color: bmwWhite,
-      ),
+    
 
       // FloatingActionButton Teması
       floatingActionButtonTheme: const FloatingActionButtonThemeData(

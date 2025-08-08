@@ -14,7 +14,7 @@ class DealersViewModel extends ChangeNotifier {
   // State
   DealersViewState _state = DealersViewState.initial;
   List<Dealer> _dealers = [];
-  Set<Marker> _markers = {};
+  final Set<Marker> _markers = {};
   String? _errorMessage;
   GoogleMapController? _mapController;
 

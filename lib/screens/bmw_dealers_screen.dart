@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:google_maps_flutter/google_maps_flutter.dart';
 import 'package:go_router/go_router.dart';
-import 'models/dealer.dart';
-import 'services/dealer_service.dart';
-import 'theme/bmw_theme.dart';
+import '../models/dealer.dart';
+import '../services/dealer_service.dart';
+import '../theme/bmw_theme.dart';
 
 class BMWDealersScreen extends StatefulWidget {
   const BMWDealersScreen({super.key});
@@ -14,7 +14,7 @@ class BMWDealersScreen extends StatefulWidget {
 
 class _BMWDealersScreenState extends State<BMWDealersScreen> {
   GoogleMapController? _mapController;
-  Set<Marker> _markers = {};
+  final Set<Marker> _markers = {};
   List<Dealer> _dealers = [];
   bool _isLoading = true;
 
@@ -91,7 +91,7 @@ class _BMWDealersScreenState extends State<BMWDealersScreen> {
                 ),
                 IconButton(
                   onPressed: () => context.pop(),
-                  icon: Icon(Icons.close, color: BMWTheme.bmwGrey),
+                  icon: const Icon(Icons.close, color: BMWTheme.bmwGrey),
                 ),
               ],
             ),
@@ -104,7 +104,7 @@ class _BMWDealersScreenState extends State<BMWDealersScreen> {
                   return Card(
                     margin: const EdgeInsets.only(bottom: 8),
                     child: ListTile(
-                      leading: Icon(
+                      leading: const Icon(
                         Icons.location_on,
                         color: BMWTheme.bmwBlue,
                         size: 30,
@@ -119,12 +119,12 @@ class _BMWDealersScreenState extends State<BMWDealersScreen> {
                           Text(dealer.address),
                           Text(
                             dealer.phone,
-                            style: TextStyle(color: BMWTheme.bmwBlue),
+                            style: const TextStyle(color: BMWTheme.bmwBlue),
                           ),
                         ],
                       ),
                       trailing: IconButton(
-                        icon: Icon(Icons.phone, color: BMWTheme.bmwBlue),
+                        icon: const Icon(Icons.phone, color: BMWTheme.bmwBlue),
                         onPressed: () {
                           ScaffoldMessenger.of(context).showSnackBar(
                             SnackBar(
@@ -198,7 +198,7 @@ class _BMWDealersScreenState extends State<BMWDealersScreen> {
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  CircularProgressIndicator(
+                  const CircularProgressIndicator(
                     color: BMWTheme.bmwBlue,
                   ),
                   const SizedBox(height: 16),

@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:google_maps_flutter/google_maps_flutter.dart';
-import 'models/dealer.dart';
-import 'services/dealer_service.dart';
-import 'theme/bmw_theme.dart';
-import 'widgets/bmw_logo.dart';
+import '../models/dealer.dart';
+import '../services/dealer_service.dart';
+import '../theme/bmw_theme.dart';
+import '../widgets/bmw_logo.dart';
 
 class DealerDetailScreen extends StatefulWidget {
   final String dealerId;
@@ -55,7 +55,7 @@ class _DealerDetailScreenState extends State<DealerDetailScreen> {
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  CircularProgressIndicator(
+                  const CircularProgressIndicator(
                     color: BMWTheme.bmwBlue,
                   ),
                   const SizedBox(height: 16),
@@ -79,7 +79,7 @@ class _DealerDetailScreenState extends State<DealerDetailScreen> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       // BMW Logo
-                      Center(
+                      const Center(
                         child: BMWLogo(),
                       ),
                       const SizedBox(height: 16),
@@ -130,7 +130,7 @@ class _DealerDetailScreenState extends State<DealerDetailScreen> {
                             children: [
                               Row(
                                 children: [
-                                  Icon(
+                                  const Icon(
                                     Icons.location_on,
                                     color: BMWTheme.bmwBlue,
                                     size: 24,

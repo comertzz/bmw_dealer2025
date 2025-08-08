@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:google_maps_flutter/google_maps_flutter.dart';
 import 'package:go_router/go_router.dart';
 import 'package:location/location.dart';
-import 'theme/bmw_theme.dart';
 
 class MapScreen extends StatefulWidget {
   const MapScreen({super.key});

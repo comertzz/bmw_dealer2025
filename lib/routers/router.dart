@@ -1,15 +1,15 @@
-import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
-import 'traffic_screen.dart';
-import 'views/dealers_screen.dart';
-import 'map_screen.dart';
-import 'views/dealer_detail_screen.dart';
+import 'package:sample_google_maps3/screens/AnimatedOnboardingScreen.dart';
+import '../screens/traffic_screen.dart';
+import '../screens/views/dealers_screen.dart';
+import '../screens/map_screen.dart';
+import '../screens/views/dealer_detail_screen.dart';
 
 final GoRouter router = GoRouter(
   initialLocation: '/',
   routes: [
     GoRoute(
-      path: '/',
+      path: '/home',
       name: 'home',
       builder: (context, state) => const DealersScreen(),
     ),
@@ -29,6 +29,13 @@ final GoRouter router = GoRouter(
     GoRoute(
         path: '/traffic',
         name: 'traffic',
-        builder: (context, state) => const TrafficMapScreen()),
+        builder: (context, state) => const TrafficMapScreen()
+        ),
+     GoRoute(
+      path: '/',
+      name: 'onboarding',
+      builder: (context, state) => const AnimatedonboardingScreen(),
+    ),
   ],
+
 );
