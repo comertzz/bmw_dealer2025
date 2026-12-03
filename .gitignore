@@ -1,4 +1,4 @@
-# Miscellaneous
+﻿# Miscellaneous
 *.class
 <<<<<<< HEAD
 *.log
@@ -49,7 +49,7 @@ app.*.map.json
 *.swp
 .buildlog/
 .history
-.env
+
 
 
 # Flutter repo-specific
@@ -160,4 +160,19 @@ app.*.symbols
 !**/ios/**/default.perspectivev3
 !/packages/flutter_tools/test/data/dart_dependencies_test/**/.packages
 !/dev/ci/**/Gemfile.lock
->>>>>>> dc63b731171710baf69f7b0a4bffe475ee336aac
+
+# Environment & Secrets (do not commit)
+.env
+.env.*
+!.env.example
+*.env
+!*.env.example
+**/android/local.properties
+**/android/key.properties
+**/*.jks
+**/*.keystore
+**/*.p12
+**/*.pem
+**/google-services.json
+**/GoogleService-Info.plist
+**/firebase_options.dart

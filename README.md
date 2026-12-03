@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🚗 BMW Bayileri Uygulaması
 
 Türkiye'deki BMW bayilerini harita üzerinde gösteren modern Flutter uygulaması. MVVM (Model-View-ViewModel) mimarisi kullanılarak geliştirilmiş, go_router ile modern navigation yapısı implement edilmiştir.
